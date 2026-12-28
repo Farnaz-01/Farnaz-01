@@ -10,15 +10,13 @@
 
 I work with data in Python and R, with experience in data analysis, natural language processing and survival modelling. I care about careful method and clear explanation.
 
+![Data to insight](assets/network.svg)
+
 ![Skill ecosystem](assets/skills.svg)
 
 ## Core Competencies
 
-| Data analysis | Machine learning | Software development |
-|:---:|:---:|:---:|
-| Cleaning and preprocessing | Classification | Object-oriented programming |
-| Exploratory analysis | Survival modelling | Web and desktop applications |
-| Visualisation | Model evaluation | Relational databases |
+![Core competencies](assets/competencies.svg)
 
 ## Workflow
 
