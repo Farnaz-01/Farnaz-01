@@ -1,18 +1,12 @@
-<div align="center">
-
-# Hi, I'm Farnaz Faria 👋
-
-**Computer Science Undergraduate · AI, Machine Learning & Data Science**
-
-American International University-Bangladesh (AIUB) · Dhaka, Bangladesh
-
-</div>
+![Farnaz Faria](assets/header.svg)
 
 ---
 
 ## 🌱 About Me
 
 I work with data in Python and R, with project experience in data analysis, natural language processing and survival modelling. I enjoy turning data into solutions for real-world problems.
+
+![Workflow](assets/pipeline.svg)
 
 ## 🛠️ Tech Stack
 
@@ -32,6 +26,12 @@ I work with data in Python and R, with project experience in data analysis, natu
 | [**Breast Cancer Survival Prediction**](https://github.com/Farnaz-01/Data-Science/tree/main/Final%20Project) | Clinical and gene expression data compared across four survival models (group project) | R |
 | [**Bangla Sentiment Classification**](https://github.com/Farnaz-01/NLP-) | Three-class sentiment analysis of social media comments (group project) | Python |
 | [**METABRIC Data Analysis**](https://github.com/Farnaz-01/Data-Science) | Data cleaning and exploratory analysis (group project) | R |
+
+## 📈 Research Highlight
+
+![Survival model results](assets/results.svg)
+
+Adding gene expression data gave small gains in most models, the largest in XGBoost and Random Survival Forest.
 
 ## 💻 Software Projects
 
